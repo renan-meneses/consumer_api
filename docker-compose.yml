@@ -1,0 +1,12 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: brasil-consulta-api
+    environment:
+      PORT: 8080
+      BRASIL_API_BASE_URL: https://brasilapi.com.br/api
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
